@@ -1,0 +1,27 @@
+/* Fix for footer spacing issue */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.page-wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-footer {
+    margin-top: auto;
+}
+
+/* Remove any extra margin/padding that might be causing the space */
+body {
+    overflow-x: hidden;
+}
+
+/* Ensure the copyright section doesn't add extra space */
+.copyright {
+    padding: 15px 0;
+    background-color: #0f0f0f; /* Match your footer background */
+}
